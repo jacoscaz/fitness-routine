@@ -1,6 +1,15 @@
 
 # Changelog
 
+## 2026-11-30
+
+- Added guidance and structure for wednesday's core work.
+- Introduced nordic curls to train hamstrings at the knees, whereas
+  hamstrings at the hip are already covered by friday's good mornings
+  and RDLs. 
+- Introduced Copenhagen planks to address missing direct work on adductors.
+- Introduced star planks to address missing direct work on abductors.
+
 ## 2026-11-24
 
 - Added note on hanging actively during dynamic hanging movements

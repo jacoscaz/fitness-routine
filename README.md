@@ -21,7 +21,7 @@ The routine lives as a printer-friendly, evolving [HTML document][r5].
 Interested in the source? [Here][r4]!
 
 [r4]: ./fitness-routine.html
-[r5]: http://htmlpreview.github.io/?https://github.com/jacoscaz/fitness-routine/blob/main/fitness-routine.html
+[r5]: https://jacoscaz.github.io/fitness-routine/
 
 ## Goals
 

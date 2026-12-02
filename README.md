@@ -4,23 +4,30 @@
 ## Intro
 
 This repository tracks the evolution of my fitness routine, which I've been
-developing and [dogfooding][i1] for a number of years.
-
-**_I am not a qualified professional and I share this program solely for
-informative purposes._** Make sure to read the [license][i2] and [liability][i3]
-sections below before continuing and always check in with your medical and
-fitness professionals before making changes to your fitness regime.
+developing and [dogfooding][i1] for a number of years. I explain the philosophy
+behind this routine in [a dedicated post on my blog][i3].
 
 [i1]: https://en.wikipedia.org/wiki/Eating_your_own_dog_food
 [i2]: #license
-[i3]: #liability
+[i3]: https://treesandrobots.com/2026/11/a-philosophy-of-lifelong-physical-practice.html
+
+I publish this routine and related materials (such as this page) under the
+[CC BY-NC-SA 4.0][i2] license.
+
+## Disclaimer
+
+**_I am not a qualified professional and I share this program solely for
+informative purposes._** Make sure to read the [license][d2] and [liability][d3]
+sections below before continuing and always check in with your medical and
+fitness professionals before making changes to your fitness regime.
+
+[d2]: #license
+[d3]: #liability
 
 ## The routine
 
-The routine lives as a printer-friendly, evolving [HTML document][r5].
-Interested in the source? [Here][r4]!
+Here's the routine as [a printer-friendly HTML document][r5].
 
-[r4]: ./fitness-routine.html
 [r5]: https://jacoscaz.github.io/fitness-routine/
 
 ## Goals
@@ -49,7 +56,6 @@ Interested in the source? [Here][r4]!
    variations that can be easily aborted.
 
 [g1]: https://journal.crossfit.com/article/what-is-fitness
-[g2]: https://en.wikipedia.org/wiki/One-repetition_maximum
 [g3]: https://en.wikipedia.org/wiki/Do_it_yourself
 
 ## Equipment
@@ -103,12 +109,28 @@ Other pieces of equipment I highly suggest:
 
 ## License
 
-<p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">This work © 2024 - 2026 by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://treesandrobots.com">Jacopo Scazzosi</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-SA 4.0 <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt=""></a></p>
+I publish this routine and related materials (such as this page) under the
+[CC BY-NC-SA 4.0][l1] license.
 
-## Liability
+In essence, you can share, copy, redistribute, adapt, remix, transform, and
+build upon this routine as long as:
+
+- You maintain attribution by giving appropriate credit, providing a link to
+  both this page and the license, and indicating if changes were made.
+- You do not use this routine for commercial purposes.
+- If you remix, transform, or build upon this routine, you distribute your
+  contributions under the same license.
+
+[l1]: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+### Liability
 
 As stated in [section 5. of the legal code of the CC BY-NC-SA 4.0][lb1]
 license, I take no responsibility for any outcome arising from or in connection
 with the use of this routine.
 
 [lb1]: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode#s5
+
+---
+
+<p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">This fitness routine and related materials © 2024 - 2026 by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://treesandrobots.com">Jacopo Scazzosi</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-SA 4.0 <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt=""></a></p>

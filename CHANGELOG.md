@@ -1,6 +1,16 @@
 
 # Changelog
 
+## 2026-12-02
+
+- Added guidance and structure for warm-ups and cool-downs through dedicated
+  per-day warm-up and cool-down cells, distributing movements from the joint
+  health & mobility section to best match each day's movement patterns.
+- Removed the joint health & mobility section as it is now redundant with the
+  new warm-up and cool-down cells, moving links into the latter.
+- Moved the weekly schedule to the top of the first column to rebalance their
+  content on the vertical axis.
+
 ## 2026-11-30
 
 - Added guidance and structure for wednesday's core work.
